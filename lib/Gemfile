@@ -1,0 +1,5 @@
+# external-arcraiders-2026 gems (build 6as5-2ea231)
+source "https://rubygems.org"
+
+gem "rake"
+# page-6as5-2ea231
