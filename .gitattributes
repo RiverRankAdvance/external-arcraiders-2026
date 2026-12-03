@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.java linguist-language=Java linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+# page-6as5-2ea231
